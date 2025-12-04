@@ -1,0 +1,135 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native / Metro
+/android/app/build/
+/android/build/
+/ios/build/
+/ios/Build/
+/ios/Pods/
+**/debug.keystore
+*.db
+*.db-journal
+
+# Gradle
+/.gradle/
+**/build/
+**/.gradle/
+local.properties
+
+# Xcode
+# CocoaPods
+/ios/Pods/
+# Xcode build
+/ios/build/
+**/DerivedData/
+*.xcuserdata
+*.xcscmblueprint
+*.xccheckout
+*.xcuserstate
+*.xcworkspace/xcuserdata
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.app
+xcdebugger/
+*.xcuserdatad
+
+# Fastlane
+/fastlane/report.xml
+/fastlane/Preview.html
+/fastlane/screenshots
+/fastlane/test_output
+
+# Bundler / Ruby
+/vendor/bundle/
+.bundle/
+
+# Environment files
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# JetBrains
+*.iml
+
+# VS Code
+.history/
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+/coverage
+coverage/
+.nyc_output/
+
+# Watchman
+.watchmanconfig
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Sentry
+/.sentryclirc
+
+# Expo
+/.expo/
+*.expo
+
+# Misc
+*.swp
+*.swo
+*.bak
+*.orig
+
+# Android Studio
+.externalNativeBuild/
+
+# Keystore and credentials
+*.keystore
+*.jks
+key.properties
+**/release.keystore
+
+# Local machine files
+/.localenv
+
+# Bundle outputs
+/dist
+/build
+
+# Yarn lock is usually committed; keep it but ignore yarn-error and debug logs above
+
+# User-specific Xcode workspace settings
+*.xcworkspace/xcuserdata/
+
+# End of file
